@@ -1,3 +1,3 @@
 How to connect go-saml to various apps / frameworks:
 
-- [[Rails + devise + omniauth|usage-rails-devise-omniauth]]
+- [Rails + Devise + Omniauth](https://github.com/uoregon-libraries/go-saml/wiki/Usage:-Rails,-Devise,-and-Omniauth)
