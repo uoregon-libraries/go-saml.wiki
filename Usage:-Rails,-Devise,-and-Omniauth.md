@@ -1,5 +1,3 @@
-# Usage with Rails (and devise and omniauth)
-
 The Rails gem install and code setup is out of scope, but I'm using this
 against our [Spotlight][1] repo, so however it's set up is how you'd set up the
 Rails side.
